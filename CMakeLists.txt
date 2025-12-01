@@ -88,6 +88,11 @@ ENDIF()
 
 IF (NOT WIN32)
   target_link_libraries(nes m)
+
+  # macOS specific libraries
+  IF (APPLE)
+    target_link_libraries(nes "-framework Cocoa" "-framework CoreAudio" "-framework AudioToolbox" "-framework CoreVideo" "-framework IOKit")
+  ENDIF()
 ELSE()
   target_link_libraries(nes winmm.lib)
 ENDIF()

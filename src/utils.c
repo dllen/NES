@@ -1,4 +1,5 @@
 #include "utils.h"
+#include <stdlib.h>
 #include <stdarg.h>
 #include <assert.h>
 #include <math.h>
